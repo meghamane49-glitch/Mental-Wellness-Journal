@@ -1,0 +1,6 @@
+{
+  "name": "Mental Wellness Journal",
+  "description": "AI-powered wellness journal featuring daily mood tracking, emotion pattern analysis, guided breathing exercises, and personalized prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
